@@ -4,8 +4,11 @@ from torch.nn.utils.rnn import pad_sequence
 from model import Transformer
 import torch.nn as nn
 import torch.optim as optim
+from pathlib import Path
 
-with open("Attention-Is-All-You-Need/data/sample_greetings.yml", "r") as f:
+BASE_DIR = Path(__file__).resolve().parents[0]
+RESOURCE = BASE_DIR / "data" / "sample_greetings.yml"
+with open(RESOURCE, "r") as f:
     data = yaml.safe_load(f)
 
 pairs = data["conversations"]       # list of [input, output]
