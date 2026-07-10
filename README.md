@@ -30,7 +30,7 @@ The paper demonstrated that self-attention alone is sufficient for sequence mode
 - Feed Forward Networks
 
 ## Repository Structure
-All components are within the model directory. Some sample data is witihn the data directory.
+All components are within the model directory. Sample data is within the data directory.
 
 ## Requirements
 - PyTorch
